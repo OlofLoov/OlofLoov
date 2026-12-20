@@ -3,7 +3,34 @@
 Fullstack Developer Consultant at [Kvadrat](https://kvadrat.se)
 
 
-## Recent :computer: stuff
+## Now
+
+[Antuna](https://antuna.app) · [repo](https://github.com/OlofLoov/antuna)
+<br />
+A native IPTV player for iPhone, iPad, Mac and Apple TV that plays the playlists and logins you already have. Live TV with a TV guide, films and series, iCloud sync between devices. Raw MPEG-TS goes through FFmpeg demuxing and VideoToolbox hardware decoding, so HDR and surround stay intact. SwiftUI, Swift 6, CloudKit, specs in OpenSpec, website and infrastructure on AWS with Terraform.
+<br />
+<img src="https://github.com/OlofLoov/antuna/blob/main/Web/site/static/images/en/apple-tv-live.jpg?raw=true" alt="Antuna live TV on Apple TV" width="640" />
+
+<br />
+<br />
+
+[Antuna Remote](https://github.com/OlofLoov/antuna-remote-controller)
+<br />
+A Bluetooth remote for Apple TV with buttons that click, built for Antuna. PCB in KiCad, enclosure as code, firmware on Nordic nRF.
+<br />
+<img src="https://github.com/OlofLoov/antuna-remote-controller/blob/main/docs/renders/board-iso.png?raw=true" alt="The remote's circuit board" width="420" />
+
+<br />
+<br />
+
+Taktiktavlan
+<br />
+A tactics board for football coaches: draw and animate plays, plan drills and training sessions, and quiz players on them. React and TypeScript, with a Bun and Drizzle backend. Its successor, Overlap, puts patterns and drills on a 3D pitch in three.js for 5v5 up to 11v11 and futsal.
+
+<br />
+<br />
+
+## Earlier stuff
 [Coloring pages app](https://github.com/OlofLoov/OlofLoov/blob/master/coloring-pages.png) 
 <br />
 Inspired by my own child’s love for coloring, i created a Next.js application that generates unique drawings for kids to color.
